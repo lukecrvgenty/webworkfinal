@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&display=swap');
+:root { --gold: #c5a059; --bg: rgba(255, 255, 255, 0.98); }
+
+body { margin: 0; font-family: 'Inter', sans-serif; }
+#map { position: absolute; top: 0; bottom: 0; width: 100%; }
+
+.mini-header { position: absolute; top: 20px; left: 20px; z-index: 10; background: var(--bg); padding: 8px 12px; border-radius: 4px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+.mini-header h1 { font-size: 0.8rem; letter-spacing: 2px; font-weight: 900; margin: 0; }
+.subtitle { font-weight: 400; color: #999; }
+
+.ui-panel { position: absolute; background: var(--bg); border-radius: 4px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); z-index: 10; padding: 12px; }
+.navigation-panel { top: 70px; left: 20px; display: flex; flex-direction: column; gap: 8px; }
+.legend-panel { bottom: 20px; right: 20px; width: 160px; }
+.layer-panel { bottom: 20px; left: 20px; display: flex; flex-direction: column; gap: 8px; }
+
+.btn-ui { border: none; background: #f0f0f0; cursor: pointer; padding: 8px; font-size: 0.6rem; font-weight: 700; border-radius: 3px; transition: 0.2s; }
+.btn-ui.active { background: var(--gold); color: white; }
+.hr { height: 1px; background: #eee; margin: 10px 0; }
+
+.item { display: flex; align-items: center; gap: 10px; font-size: 0.7rem; font-weight: 600; margin-bottom: 6px; }
+h4 { font-size: 0.55rem; color: #aaa; letter-spacing: 1px; margin: 0 0 8px 0; }
+
+.dot { width: 10px; height: 10px; border-radius: 50%; }
+.rect { width: 10px; height: 10px; border-radius: 2px; }
+.dot.tree { background: #2ecc71; border: 2px solid #fff; box-shadow: 0 0 0 1px #2ecc71; }
+.dot.project { background: var(--gold); }
+
+.toggle { display: flex; align-items: center; gap: 10px; cursor: pointer; font-size: 0.75rem; font-weight: 600; }
+.toggle input { display: none; }
+.toggle span { width: 26px; height: 14px; background: #ddd; border-radius: 10px; position: relative; display: inline-block; }
+.toggle span::before { content: ''; position: absolute; width: 10px; height: 10px; left: 2px; top: 2px; background: white; border-radius: 50%; transition: 0.2s; }
+input:checked + span { background: var(--gold); }
+input:checked + span::before { transform: translateX(12px); }

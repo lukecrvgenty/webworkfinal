@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>workshop</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset='utf-8' />
+    <title>ALPHASIS | Masterplan</title>
+    <meta name='viewport' content='initial-scale=1,maximum-scale=1,user-scalable=no' />
+    <script src="https://unpkg.com/maplibre-gl@^5.16.0/dist/maplibre-gl.js"></script>
+    <link href="https://unpkg.com/maplibre-gl@^5.16.0/dist/maplibre-gl.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id='map'></div>
+    <div class="mini-header"><h1>ALPHASIS <span class="subtitle">| Rennes</span></h1></div>
+
+    <div id="app-ui">
+        <aside class="ui-panel navigation-panel">
+            <button id="VueProjet" class="btn-ui active">3D</button>
+            <button id="VueRennes" class="btn-ui">2D</button>
+        </aside>
+
+        <aside class="ui-panel legend-panel">
+            <h4>ARBRES PROJET</h4>
+            <div class="item"><span class="dot tree"></span> Nouveaux Arbres</div>
+            <div class="hr"></div>
+            <h4>VÉGÉTATION</h4>
+            <div class="item"><span class="rect" style="background:#1e8449"></span> Arbustif</div>
+            <div class="item"><span class="rect" style="background:#52be80"></span> Herbacé</div>
+            <div class="item"><span class="rect" style="background:#145a32"></span> Haies</div>
+            <div class="hr"></div>
+            <div class="item"><span class="dot project"></span> Projet Bâti</div>
+        </aside>
+
+        <aside class="ui-panel layer-panel">
+            <label class="toggle"><input type="checkbox" id="BatisCB" onchange="switchlayer('batiments-3d')" checked><span></span> Bâtis</label>
+            <label class="toggle"><input type="checkbox" id="VegeCB" onchange="switchlayer('arbres')" checked><span></span> Végétation</label>
+            <button id="export-img" class="btn-ui" style="margin-top:10px; width:100%">PNG</button>
+        </aside>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
